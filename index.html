@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سكينة — مصحف ودعاء</title>
+<meta name="description" content="سكينة: مصحف ودعاء لنظام أندرويد.">
+<meta name="theme-color" content="#0f5132">
+<style>
+:root{--green:#0f5132;--green2:#1b7a4e;--gold:#b8892d;--paper:#f8f5ec;--ink:#1d2a24;--muted:#5d6b63}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 56px}
+header{text-align:center;padding:8px 0 4px}
+h1{font-size:clamp(30px,6vw,44px);margin:0;color:var(--green);letter-spacing:.5px}
+.en{font-size:15px;color:var(--muted);margin:6px 0 0;direction:ltr;font-family:"Segoe UI",Arial,sans-serif}
+.lead{font-size:clamp(16px,2.4vw,19px);max-width:34em;margin:18px auto 0;text-align:center;color:#33443b}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 30px}
+.shots figure{margin:0;background:#fff;border:1px solid #e6dfcd;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(15,81,50,.07)}
+.shots img{display:block;width:100%;height:auto}
+.dl{text-align:center;margin:6px 0 0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:19px;padding:16px 42px;border-radius:999px;box-shadow:0 8px 20px rgba(15,81,50,.22)}
+.btn:hover{background:var(--green2)}
+.note{margin:12px 0 0;font-size:13px;color:var(--muted);text-align:center}
+@media (max-width:820px){
+  .shots{grid-template-columns:repeat(2,1fr);gap:10px}
+  .wrap{padding:20px 14px 40px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>سكينة</h1>
+    <p class="en">Sakina — Quran and du‘a for Android</p>
+    <p class="lead">مصحف كامل بترتيب الصفحة المطبوعة، مع الأذكار والأدعية ومواقيت الصلاة والمراجعة.</p>
+  </header>
+
+  <section class="shots" aria-label="صور من التطبيق">
+    <figure><img src="shot-mushaf.png" alt="صفحة من المصحف"></figure>
+    <figure><img src="shot-home.png" alt="الشاشة الرئيسية ومواقيت الصلاة"></figure>
+    <figure><img src="shot-hifz.png" alt="الحفظ والمراجعة"></figure>
+    <figure><img src="shot-dua.png" alt="الأذكار والأدعية"></figure>
+  </section>
+
+  <div class="dl">
+    <a class="btn" href="https://github.com/sakinaquran/sakina-releases/releases/latest/download/sakina-latest.apk">تحميل التطبيق</a>
+    <p class="note">لنظام أندرويد</p>
+  </div>
+</div>
+</body>
+</html>

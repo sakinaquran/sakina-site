@@ -20,6 +20,15 @@ export default {
       h.delete('Set-Cookie');
       return new Response(upstream.body, { status: upstream.status, headers: h });
     }
-    return env.ASSETS.fetch(request);
+
+    const res = await env.ASSETS.fetch(request);
+    const type = res.headers.get('content-type') || '';
+    if (!type.includes('text/html')) return res;
+
+    const body = (await res.text()).split(APK).join('/sakina-latest.apk');
+    const headers = new Headers(res.headers);
+    headers.delete('content-length');
+    headers.delete('etag');
+    return new Response(body, { status: res.status, headers });
   },
 };
